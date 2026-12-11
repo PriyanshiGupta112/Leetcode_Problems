@@ -184,6 +184,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | ------- |
 | [0002-add-two-numbers](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0189-rotate-array) |
+| [0342-power-of-four](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [1006-clumsy-factorial](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1006-clumsy-factorial) |
@@ -262,6 +263,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0002-add-two-numbers](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0021-merge-two-sorted-lists) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0234-palindrome-linked-list) |
+| [0342-power-of-four](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -292,4 +294,8 @@ Continuously learning, solving problems, and improving one solution at a time.
 |  |
 | ------- |
 | [0046-permutations](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0046-permutations) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
