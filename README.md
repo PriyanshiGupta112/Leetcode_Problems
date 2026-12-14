@@ -35,6 +35,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0142-linked-list-cycle-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0142-linked-list-cycle-ii) |
 | [0383-ransom-note](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1207-unique-number-of-occurrences) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -114,6 +115,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0189-rotate-array](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0189-rotate-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0496-next-greater-element-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0713-subarray-product-less-than-k](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0739-daily-temperatures) |
@@ -232,6 +234,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0020-valid-parentheses](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0739-daily-temperatures) |
 | [1006-clumsy-factorial](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1006-clumsy-factorial) |
@@ -257,6 +260,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0739-daily-temperatures) |
 ## Enumeration
