@@ -35,6 +35,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0142-linked-list-cycle-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0142-linked-list-cycle-ii) |
 | [0383-ransom-note](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0930-binary-subarrays-with-sum](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1207-unique-number-of-occurrences) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1695-maximum-erasure-value](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1695-maximum-erasure-value) |
@@ -86,6 +87,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | ------- |
 | [0076-minimum-window-substring](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0076-minimum-window-substring) |
 | [0713-subarray-product-less-than-k](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0713-subarray-product-less-than-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -113,6 +115,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0503-next-greater-element-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0713-subarray-product-less-than-k](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0739-daily-temperatures) |
+| [0930-binary-subarrays-with-sum](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1207-unique-number-of-occurrences) |
 | [1266-minimum-time-visiting-all-points](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -313,5 +316,6 @@ Continuously learning, solving problems, and improving one solution at a time.
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0713-subarray-product-less-than-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
