@@ -109,6 +109,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0045-jump-game-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0055-jump-game) |
+| [0084-largest-rectangle-in-histogram](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -235,6 +236,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | ------- |
 | [0020-valid-parentheses](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
@@ -263,6 +265,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0739-daily-temperatures) |
@@ -330,4 +333,8 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [0930-binary-subarrays-with-sum](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
