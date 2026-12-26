@@ -52,6 +52,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -154,6 +155,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3838-weighted-word-mapping](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 | [4020-elevator-requests-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/4020-elevator-requests-i) |
 ## Simulation
 |  |
@@ -170,6 +172,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [3360-stone-removal-game](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 | [4020-elevator-requests-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/4020-elevator-requests-i) |
 ## Two Pointers
 |  |
@@ -236,6 +239,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [2974-minimum-number-game](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/2974-minimum-number-game) |
 | [3467-transform-array-by-parity](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
