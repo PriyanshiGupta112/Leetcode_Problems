@@ -78,6 +78,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3838-weighted-word-mapping](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -173,6 +174,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [3498-reverse-degree-of-a-string](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/4020-elevator-requests-i) |
 ## Two Pointers
 |  |
@@ -225,6 +227,7 @@ Continuously learning, solving problems, and improving one solution at a time.
 | [3360-stone-removal-game](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
