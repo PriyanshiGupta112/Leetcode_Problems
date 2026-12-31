@@ -355,4 +355,8 @@ Continuously learning, solving problems, and improving one solution at a time.
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/PriyanshiGupta112/Leetcode_Problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
